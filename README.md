@@ -1,19 +1,19 @@
 <div align="center">
 
-<a href="https://slazyverse.github.io/after-the-third-tunnel/"><img src="docs/media/hero.webp" alt="An old green and cream bus waits on a mountain road at night, its headlights cutting through the mist" width="100%"></a>
+<a href="https://slazyverse.github.io/after-the-third-tunnel/"><img src="docs/media/hero.webp" alt="A man stands on a foggy mountain road at night, facing the headlights of a bus" width="100%"></a>
 
 # After the Third Tunnel
 
 **You drive the last night bus over the mountain. One passenger has a warning for you.**
 
-A psychological horror game that opens in a browser tab. No download, no account.
+A horror game with jump scares that opens in a browser tab. No download, no account. Recommended from 16 years.
 
 [![Play the free opening](https://img.shields.io/badge/▶_Play_the_free_opening-in_your_browser-ffb75e?style=for-the-badge&labelColor=1f4636)](https://slazyverse.github.io/after-the-third-tunnel/)
 
 ![PlayCanvas 2.25](https://img.shields.io/badge/PlayCanvas-2.25-e05f2c)
 ![WebGL 2](https://img.shields.io/badge/WebGL-2-990000?logo=webgl)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)
-![About 8 MB](https://img.shields.io/badge/size-about_8_MB-2b8a3e)
+![About 11 MB](https://img.shields.io/badge/size-about_11_MB-2b8a3e)
 [![Licence: all rights reserved](https://img.shields.io/badge/licence-all_rights_reserved-555)](LICENSE)
 
 </div>
@@ -29,16 +29,16 @@ Twenty to midnight at the Kalsar depot. The 7N goes up the hill once a night, an
 <table>
 <tr>
 <td width="50%"><img src="docs/media/cockpit.webp" alt="View from the driver's seat: lit dials, a marigold garland, rain and a wet road in the headlights"><br><sub><b>A heavy old bus.</b> It leans, needs time to stop and slides sooner in the rain.</sub></td>
-<td width="50%"><img src="docs/media/passengers.webp" alt="Passengers sitting in the dim light of the bus"><br><sub><b>They remember you.</b> Whether you stopped, answered, or said nothing.</sub></td>
+<td width="50%"><img src="docs/media/mirror.webp" alt="The inside mirror shows three passengers and a pale man who has no ticket"><br><sub><b>The mirror disagrees with the aisle.</b> Six passengers have a ticket.</sub></td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/media/tunnel.webp" alt="The bus drives towards a lit stone tunnel at night"><br><sub><b>Nine kilometres of mountain road.</b> Keep an eye on the mirror.</sub></td>
+<td colspan="2"><img src="docs/media/shadow.webp" alt="In a tunnel, the shadow of a second bus runs along the wall"><br><sub><b>One bus, two shadows.</b> Ten kilometres of mountain road, three tunnels, three difficulties.</sub></td>
 </tr>
 </table>
 
 ## What you can play today
 
-The **free opening**: the depot, the first road and the first strange stop, about ten minutes of driving. The whole journey, with seven chapters and three endings, will be sold as a single payment without advertisements or subscription. Sales have not opened yet.
+The **free opening**: the depot, the first road, four passengers and the first two things that should not be there, about seven minutes. The whole journey, with 31 different scares, three difficulties and three endings, will be sold as a single payment without advertisements or subscription. Sales have not opened yet.
 
 ## Controls
 
@@ -64,8 +64,9 @@ Most keys can be changed in the game.
 | **Computer** | Windows, macOS or Linux with keyboard and mouse. Not made for phones |
 | **Browser** | Made for a current Chrome or Edge; needs WebGL 2 |
 | **Runs slowly?** | Settings, Graphics, Low |
-| **Content** | Unease, darkness, death as a theme, a few sudden sounds. No blood. Suggested from 12 years |
-| **Comfort** | Subtitles in several sizes, less camera movement, brightness, help with steering |
+| **Content** | Jump scares, sudden loud sounds, darkness, drowned people, the death of a child as a theme. No blood. Recommended from 16 years; our own advice, not an official rating |
+| **Comfort** | Softer pictures, no sudden loudness, less shaking, a volume for scares, subtitles in several sizes, brightness, help with steering |
+| **Voices** | Temporary: made by a computer, to be replaced by actors |
 | **Privacy** | Your journey is stored only in your own browser. No tracking |
 
 ## Tell us what you felt
