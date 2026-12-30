@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.0.0, 30 December 2026
+### The Nightmare Edition
+- One difficulty: Nightmare. The choice of three is gone
+- The whole game now has four complete stories with 68 different scares and twelve endings
+- The free opening stays the beginning of the first story
+- For adults: a new content warning, recommended from 18 years; our own advice, not an official rating
+- A limiter for the loudest peaks and less camera shake in the settings
+- Journeys saved with older versions go on
+
 ## 2.0.0, 30 December 2026
 ### The horror edition
 - The free opening is new: more conversations, spoken lines, whispers, and two things that should not be there

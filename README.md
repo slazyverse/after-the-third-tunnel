@@ -4,9 +4,9 @@
 
 # After the Third Tunnel
 
-**You drive the last night bus over the mountain. One passenger has a warning for you.**
+**Four night buses. Four drivers. Nobody gets off.**
 
-A horror game with jump scares that opens in a browser tab. No download, no account. Recommended from 16 years.
+Supernatural horror for adults that opens in a browser tab. One difficulty: **Nightmare. The only way through.** No download, no account. Recommended from 18 years.
 
 [![Play the free opening](https://img.shields.io/badge/▶_Play_the_free_opening-in_your_browser-ffb75e?style=for-the-badge&labelColor=1f4636)](https://slazyverse.github.io/after-the-third-tunnel/)
 
@@ -32,13 +32,24 @@ Twenty to midnight at the Kalsar depot. The 7N goes up the hill once a night, an
 <td width="50%"><img src="docs/media/mirror.webp" alt="The inside mirror shows three passengers and a pale man who has no ticket"><br><sub><b>The mirror disagrees with the aisle.</b> Six passengers have a ticket.</sub></td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/media/shadow.webp" alt="In a tunnel, the shadow of a second bus runs along the wall"><br><sub><b>One bus, two shadows.</b> Ten kilometres of mountain road, three tunnels, three difficulties.</sub></td>
+<td colspan="2"><img src="docs/media/shadow.webp" alt="In a tunnel, the shadow of a second bus runs along the wall"><br><sub><b>One bus, two shadows.</b> Ten kilometres of mountain road and three tunnels in the first story.</sub></td>
 </tr>
 </table>
 
 ## What you can play today
 
-The **free opening**: the depot, the first road, four passengers and the first two things that should not be there, about seven minutes. The whole journey, with 31 different scares, three difficulties and three endings, will be sold as a single payment without advertisements or subscription. Sales have not opened yet.
+The **free opening**: the depot, the first road, four passengers and the first two things that should not be there, about seven minutes.
+
+The whole game has four complete stories, each with its own road, driver, passengers and three endings, and 68 different scares:
+
+| | |
+|---|---|
+| **The Last Route** | Six passengers get on, and they already know how you drive |
+| **The Return Ticket** | A girl has a ticket for a village that has been under water for twenty-three years |
+| **The Bus That Never Arrived** | Nobody sits at the wheel. There are four rules |
+| **The Road Beneath the Road** | Your passengers talk about tonight as if it were long ago |
+
+It will be sold as a single payment without advertisements or subscription. Sales have not opened yet.
 
 ## Controls
 
@@ -64,8 +75,8 @@ Most keys can be changed in the game.
 | **Computer** | Windows, macOS or Linux with keyboard and mouse. Not made for phones |
 | **Browser** | Made for a current Chrome or Edge; needs WebGL 2 |
 | **Runs slowly?** | Settings, Graphics, Low |
-| **Content** | Jump scares, sudden loud sounds, darkness, drowned people, the death of a child as a theme. No blood. Recommended from 16 years; our own advice, not an official rating |
-| **Comfort** | Softer pictures, no sudden loudness, less shaking, a volume for scares, subtitles in several sizes, brightness, help with steering |
+| **Content** | Intense supernatural horror: jump scares, sudden loud sounds, darkness, drowning, dead bodies and distorted faces, the deaths of children, guilt and grief, a road accident. No blood, no weapons. Recommended from 18 years; our own advice, not an official rating |
+| **Comfort** | A limiter for the loudest peaks, less camera shake, separate volumes, subtitles in several sizes, brightness, help with steering. None of them removes a scare |
 | **Voices** | Temporary: made by a computer, to be replaced by actors |
 | **Privacy** | Your journey is stored only in your own browser. No tracking |
 
