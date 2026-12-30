@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- After the Third Tunnel (c) 2026 Slazyverse. All rights reserved. Copying, re-hosting or selling this game is not allowed. The real game: https://slazyverse.github.io/after-the-third-tunnel/ Free libraries inside keep their own licences, see licences.txt. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>After the Third Tunnel: The Last Route</title>
+  <meta name="description" content="You drive the last night bus over a Himalayan mountain road. One passenger has a warning for you. A psychological horror game for your browser.">
+  <link rel="canonical" href="https://slazyverse.github.io/after-the-third-tunnel/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://slazyverse.github.io/after-the-third-tunnel/">
+  <meta property="og:image" content="https://slazyverse.github.io/after-the-third-tunnel/card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#070a10">
+  <meta property="og:title" content="After the Third Tunnel">
+  <meta property="og:description" content="Whatever happens, don't stop the bus after the third tunnel.">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/site-Bldf--zw.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/access-DQYTXvj0.js">
+  <link rel="stylesheet" crossorigin href="./assets/access-DBuQJmWT.css">
+  <link rel="stylesheet" crossorigin href="./assets/site-CPaq0Py9.css">
+</head>
+<body>
+  <header class="hero">
+    <img src="./assets/site/hero.webp" alt="An old green and cream bus waits under a lamp at a mountain depot at night" width="1920" height="1080" fetchpriority="high">
+    <div class="hero-text">
+      <h1>After the Third Tunnel</h1>
+      <p class="hindi" lang="hi">तीसरी सुरंग के बाद</p>
+      <p class="lead">Twenty to midnight. You take the last bus over the mountain. One of your passengers leans forward and says: “Whatever happens, don’t stop the bus after the third tunnel.”</p>
+      <div class="actions"><a class="button" id="play" href="play.html">Play the free opening</a><a class="quiet" id="buy-link" href="#buy">Buy the whole game</a></div>
+      <p class="small">Runs in your browser on a computer. Nothing to install, no account.</p>
+    </div>
+  </header>
+  <main>
+    <section class="split">
+      <img src="./assets/site/cockpit.webp" alt="View from the driver's seat: lit dials, a marigold garland and a wet road in the headlights" width="1600" height="900" loading="lazy">
+      <div><h2>A heavy old bus</h2><p>Nine and a half tonnes on tired springs. It leans in the bends, needs time to stop and slides sooner in the rain. The dials, mirrors, wipers and radio all do what they should.</p><p>Some stretches have no barrier.</p></div>
+    </section>
+    <section class="split turn">
+      <img src="./assets/site/passengers.webp" alt="Passengers sitting in the dim light of the bus, one looking straight at the driver" width="1600" height="900" loading="lazy">
+      <div><h2>Six people who remember you</h2><p>A teacher, a mother, a constable, a contractor, a voice from the radio and a doctor. They notice whether you stop, answer, listen, or say nothing at all. Later on, it matters.</p><p>Keep an eye on the mirror. It does not always agree with the aisle.</p></div>
+    </section>
+    <section class="split">
+      <img src="./assets/site/tunnel.webp" alt="The bus drives towards a stone tunnel mouth in the rain" width="1600" height="900" loading="lazy">
+      <div><h2>One road, three endings</h2><p>Nine kilometres of mountain road, from Kalsar depot to Suryagaon. A first journey takes about half an hour. What you find out, and what you do after the third tunnel, decides how the night ends.</p></div>
+    </section>
+    <section id="buy" class="buy">
+      <h2>The whole journey</h2>
+      <p>Pay once and keep it. No advertisements, no subscription, nothing else to buy. After the purchase the game no longer needs our server.</p>
+      <p id="shop-state" role="status"></p>
+      <div class="actions"><button class="button" id="buy-button" type="button">Buy</button><a class="quiet" href="play.html">Try the free opening first</a></div>
+      <details><summary>Restore a purchase</summary><form id="restore"><label for="code">Restore code</label><input id="code" name="code" autocomplete="off" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX" maxlength="40" required><button type="submit">Restore</button></form></details>
+      <div id="receipt" hidden><h3>Thank you. The road is open.</h3><p id="receipt-code"></p><a class="button" href="play.html">Start driving</a></div>
+    </section>
+    <section class="facts">
+      <h2>Good to know</h2>
+      <dl>
+        <dt>Computer</dt><dd>Windows, macOS or Linux with a keyboard and mouse. Not made for phones.</dd>
+        <dt>Browser</dt><dd>A current Chrome or Edge is best. Any browser with WebGL 2 can start it.</dd>
+        <dt>Content</dt><dd>Unease, darkness, death as a theme and a few sudden sounds. No blood, no violence. Suggested from 12 years.</dd>
+        <dt>Comfort</dt><dd>Subtitles in several sizes, less camera movement, brightness, help with steering, and keys you can change.</dd>
+      </dl>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Slazyverse. All places, people and companies in the game are invented.</p>
+    <details><summary>Privacy</summary><p>The game keeps your journey and settings in this browser only. There is no tracking and no analytics. If you buy the game, the payment is handled by Razorpay; our server stores the order number and a scrambled copy of your restore code, but not your name or e-mail address.</p></details>
+    <details><summary>Credits and licences</summary><div id="credits"></div><p><a href="licences.txt">Full licence texts</a></p></details>
+  </footer>
+</body>
+</html>
