@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>After the Third Tunnel: The Last Route</title>
-  <meta name="description" content="You drive the last night bus over a Himalayan mountain road. One passenger has a warning for you. A psychological horror game for your browser.">
+  <meta name="description" content="A horror game for your browser. You drive the last night bus over a Himalayan mountain road. Six passengers, three tunnels, and somebody who has no ticket.">
   <link rel="canonical" href="https://slazyverse.github.io/after-the-third-tunnel/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://slazyverse.github.io/after-the-third-tunnel/">
@@ -17,37 +17,66 @@
   <meta property="og:title" content="After the Third Tunnel">
   <meta property="og:description" content="Whatever happens, don't stop the bus after the third tunnel.">
   <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/site-Bldf--zw.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/access-DQYTXvj0.js">
+  <script type="module" crossorigin src="./assets/site-BEUpJSEJ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/access-BLBGnG03.js">
+  <link rel="modulepreload" crossorigin href="./assets/voice-id-DWUA7EZG.js">
   <link rel="stylesheet" crossorigin href="./assets/access-DBuQJmWT.css">
-  <link rel="stylesheet" crossorigin href="./assets/site-CPaq0Py9.css">
+  <link rel="stylesheet" crossorigin href="./assets/site-DFeEgeyv.css">
 </head>
 <body>
   <header class="hero">
-    <img src="./assets/site/hero.webp" alt="An old green and cream bus waits under a lamp at a mountain depot at night" width="1920" height="1080" fetchpriority="high">
+    <img src="./assets/site/hero.webp" alt="A man stands on a foggy mountain road at night, facing the headlights of a bus" width="1920" height="1080" fetchpriority="high">
     <div class="hero-text">
       <h1>After the Third Tunnel</h1>
       <p class="hindi" lang="hi">तीसरी सुरंग के बाद</p>
       <p class="lead">Twenty to midnight. You take the last bus over the mountain. One of your passengers leans forward and says: “Whatever happens, don’t stop the bus after the third tunnel.”</p>
-      <div class="actions"><a class="button" id="play" href="play.html">Play the free opening</a><a class="quiet" id="buy-link" href="#buy">Buy the whole game</a></div>
-      <p class="small">Runs in your browser on a computer. Nothing to install, no account.</p>
+      <div class="actions"><a class="button" id="play" href="play.html">Play the free opening</a><a class="quiet" href="#trailer">Watch the trailer</a><a class="quiet" id="buy-link" href="#buy">Buy the whole game</a></div>
+      <p class="small">A horror game with jump scares, recommended from 16 years. Runs in your browser on a computer. Nothing to install, no account.</p>
     </div>
   </header>
   <main>
+    <section id="trailer" class="film">
+      <video controls preload="none" poster="./assets/site/poster.webp" width="1280" height="720" playsinline><source src="./assets/site/trailer.mp4" type="video/mp4"><track kind="captions" src="./assets/site/trailer.vtt" srclang="en" label="English"></video>
+      <p>Every picture in it comes from the running game. It has sudden loud sounds.</p>
+    </section>
     <section class="split">
+      <div><h2>Seat fourteen is taken</h2><p>The 7N is an old bus on an old road: nine and a half tonnes, tired springs, wet asphalt and stretches without a barrier. You start the engine, open the doors, sell the tickets and drive.</p><p>For the first minutes it is an ordinary night. Then the ticket machine prints one ticket too many. Then you look into the mirror.</p></div>
       <img src="./assets/site/cockpit.webp" alt="View from the driver's seat: lit dials, a marigold garland and a wet road in the headlights" width="1600" height="900" loading="lazy">
-      <div><h2>A heavy old bus</h2><p>Nine and a half tonnes on tired springs. It leans in the bends, needs time to stop and slides sooner in the rain. The dials, mirrors, wipers and radio all do what they should.</p><p>Some stretches have no barrier.</p></div>
     </section>
-    <section class="split turn">
-      <img src="./assets/site/passengers.webp" alt="Passengers sitting in the dim light of the bus, one looking straight at the driver" width="1600" height="900" loading="lazy">
-      <div><h2>Six people who remember you</h2><p>A teacher, a mother, a constable, a contractor, a voice from the radio and a doctor. They notice whether you stop, answer, listen, or say nothing at all. Later on, it matters.</p><p>Keep an eye on the mirror. It does not always agree with the aisle.</p></div>
+    <section class="people">
+      <h2>Six passengers who remember you</h2>
+      <p>They notice whether you stop, answer, listen or say nothing at all. Later on, it matters.</p>
+      <div class="faces" id="faces">
+        <figure><img src="./assets/site/face-gopal.webp" alt="Gopal, an older man with a short grey beard" width="720" height="900" loading="lazy"><figcaption><b>Gopal Negi</b>, a retired teacher. Counts things. <button type="button" data-voice="gopal">Hear him</button></figcaption></figure>
+        <figure><img src="./assets/site/face-kamla.webp" alt="Kamla, a woman looking out of the window" width="720" height="900" loading="lazy"><figcaption><b>Kamla</b>, on her way to her daughter. <button type="button" data-voice="kamla">Hear her</button></figcaption></figure>
+        <figure><img src="./assets/site/face-bisht.webp" alt="Constable Bisht in uniform and cap" width="720" height="900" loading="lazy"><figcaption><b>Constable Bisht</b>, who writes everything down. <button type="button" data-voice="bisht">Hear him</button></figcaption></figure>
+        <figure><img src="./assets/site/face-saxena.webp" alt="Saxena, a man in a dark suit, looking up from under his brows" width="720" height="900" loading="lazy"><figcaption><b>Saxena</b>, a contractor in a hurry. <button type="button" data-voice="saxena">Hear him</button></figcaption></figure>
+        <figure><img src="./assets/site/face-tara.webp" alt="Tara, a doctor in a white coat" width="720" height="900" loading="lazy"><figcaption><b>Dr Tara</b>, whose window mists over. <button type="button" data-voice="tara">Hear her</button></figcaption></figure>
+        <figure><img src="./assets/site/face-meher.webp" alt="Meher, a young woman, her face half in shadow" width="720" height="900" loading="lazy"><figcaption><b>Meher</b>. You know her voice from the radio. <button type="button" data-voice="meher">Hear her</button></figcaption></figure>
+      </div>
+      <p class="small" id="voice-line" role="status">All of them speak. These voices are temporary: a computer made them, and actors will replace them.</p>
     </section>
-    <section class="split">
-      <img src="./assets/site/tunnel.webp" alt="The bus drives towards a stone tunnel mouth in the rain" width="1600" height="900" loading="lazy">
-      <div><h2>One road, three endings</h2><p>Nine kilometres of mountain road, from Kalsar depot to Suryagaon. A first journey takes about half an hour. What you find out, and what you do after the third tunnel, decides how the night ends.</p></div>
+    <section class="wide">
+      <img src="./assets/site/mirror.webp" alt="The inside mirror shows three passengers and, behind the constable, a pale man who has no ticket" width="1600" height="900" loading="lazy">
+      <div><h2>The mirror disagrees with the aisle</h2><p>What frightens you is standing in the same world as you do. It sits in the seat you just looked at. It casts a shadow on the tunnel wall. It is gone when you turn your head, and sometimes it is not.</p></div>
+    </section>
+    <section class="pair">
+      <figure><img src="./assets/site/shadow.webp" alt="In a tunnel, the shadow of a second bus with heads in its windows runs along the wall" width="1600" height="900" loading="lazy"><figcaption>One bus. Two shadows.</figcaption></figure>
+      <figure><img src="./assets/site/hands.webp" alt="Pale handprints of different sizes cover the left half of the windscreen" width="1600" height="900" loading="lazy"><figcaption>They want to come in. Or out.</figcaption></figure>
+    </section>
+    <section class="levels">
+      <h2>Three ways to drive the night</h2>
+      <p>Same road, same story, same three endings. You choose how much of it comes close, and you can change your mind on the way.</p>
+      <div class="cards">
+        <div class="easy"><h3>Night Journey</h3><p class="tag">Easy, 8 to 10 scares</p><p>Atmosphere before shock. Things are wrong, but they keep their distance and give you time.</p></div>
+        <div class="medium"><h3>Disturbing Journey</h3><p class="tag">Medium, 12 to 15 scares</p><p>They are inside the bus. Do not trust the mirror, and do not trust the seats.</p></div>
+        <div class="hard"><h3>Nightmare Journey</h3><p class="tag">Hard, 16 to 18 scares</p><p>Everything, close, and mostly without warning. Not for everybody.</p></div>
+      </div>
+      <p class="small">There are 31 different scares, and every journey picks its own. The free opening has two of the quiet ones.</p>
     </section>
     <section id="buy" class="buy">
       <h2>The whole journey</h2>
+      <p>Ten kilometres of mountain road, about half an hour for a first journey, three endings. What you find out, and what you do after the third tunnel, decides which one is yours.</p>
       <p>Pay once and keep it. No advertisements, no subscription, nothing else to buy. After the purchase the game no longer needs our server.</p>
       <p id="shop-state" role="status"></p>
       <div class="actions"><button class="button" id="buy-button" type="button">Buy</button><a class="quiet" href="play.html">Try the free opening first</a></div>
@@ -55,18 +84,19 @@
       <div id="receipt" hidden><h3>Thank you. The road is open.</h3><p id="receipt-code"></p><a class="button" href="play.html">Start driving</a></div>
     </section>
     <section class="facts">
-      <h2>Good to know</h2>
+      <h2>Before you get in</h2>
       <dl>
-        <dt>Computer</dt><dd>Windows, macOS or Linux with a keyboard and mouse. Not made for phones.</dd>
-        <dt>Browser</dt><dd>A current Chrome or Edge is best. Any browser with WebGL 2 can start it.</dd>
-        <dt>Content</dt><dd>Unease, darkness, death as a theme and a few sudden sounds. No blood, no violence. Suggested from 12 years.</dd>
-        <dt>Comfort</dt><dd>Subtitles in several sizes, less camera movement, brightness, help with steering, and keys you can change.</dd>
+        <dt>What is in it</dt><dd>Jump scares, sudden loud sounds, darkness, narrow spaces, drowned people, and an accident in which a child died. No blood and no weapons. Nothing flashes faster than three times a second. We recommend it from 16 years; this is our own advice, not an official rating.</dd>
+        <dt>If it is too much</dt><dd>You can pause at any moment. Settings can soften the pictures, take away sudden loudness, calm the camera, and turn the scares down on a volume control of their own.</dd>
+        <dt>Easier to play</dt><dd>Subtitles for every voice and whisper in several sizes, brightness, help with steering, and keys you can change.</dd>
+        <dt>Computer</dt><dd>Windows, macOS or Linux with a keyboard and mouse, 4 GB of free memory and a graphics card that is not older than about eight years. There are three picture settings. Not made for phones.</dd>
+        <dt>Browser</dt><dd>A current Chrome or Edge is best. It needs WebGL 2. Headphones make it worse, in the good way.</dd>
       </dl>
     </section>
   </main>
   <footer>
     <p>© 2026 Slazyverse. All places, people and companies in the game are invented.</p>
-    <details><summary>Privacy</summary><p>The game keeps your journey and settings in this browser only. There is no tracking and no analytics. If you buy the game, the payment is handled by Razorpay; our server stores the order number and a scrambled copy of your restore code, but not your name or e-mail address.</p></details>
+    <p><a href="privacy.html">Privacy</a></p>
     <details><summary>Credits and licences</summary><div id="credits"></div><p><a href="licences.txt">Full licence texts</a></p></details>
   </footer>
 </body>
