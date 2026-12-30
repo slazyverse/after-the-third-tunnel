@@ -1,0 +1,18 @@
+name: Something is broken
+description: The game stops, looks wrong or does not react
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: "What did you do, and what did you expect instead?" }
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes: { label: Where on the road?, placeholder: "At the depot, near Dhungi, in the menu..." }
+  - type: input
+    id: machine
+    attributes: { label: Computer and browser, placeholder: "Windows 11, Edge 143, laptop without graphics card" }
+    validations: { required: true }
+  - type: dropdown
+    id: quality
+    attributes: { label: Graphics setting, options: [Low, Medium, High, I don't know] }

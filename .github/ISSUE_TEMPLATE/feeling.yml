@@ -1,0 +1,8 @@
+name: How it felt
+description: Driving, darkness, sound, pace, fear
+labels: [feedback]
+body:
+  - type: textarea
+    id: moment
+    attributes: { label: Which moment, and what did you feel?, description: "Too dark, too slow, too hard, not frightening, just right. Please don't reveal the later story." }
+    validations: { required: true }
