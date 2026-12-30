@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>After the Third Tunnel: The Last Route</title>
-  <meta name="description" content="A horror game for your browser. You drive the last night bus over a Himalayan mountain road. Six passengers, three tunnels, and somebody who has no ticket.">
+  <title>After the Third Tunnel: a horror game about four night buses</title>
+  <meta name="description" content="An adult supernatural horror game for your browser. Four night buses, four drivers, four stories. One difficulty: Nightmare.">
   <link rel="canonical" href="https://slazyverse.github.io/after-the-third-tunnel/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://slazyverse.github.io/after-the-third-tunnel/">
@@ -17,11 +17,11 @@
   <meta property="og:title" content="After the Third Tunnel">
   <meta property="og:description" content="Whatever happens, don't stop the bus after the third tunnel.">
   <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/site-BEUpJSEJ.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/access-BLBGnG03.js">
-  <link rel="modulepreload" crossorigin href="./assets/voice-id-DWUA7EZG.js">
+  <script type="module" crossorigin src="./assets/site-M7jWJul2.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/access-B8D-P6Rq.js">
+  <link rel="modulepreload" crossorigin href="./assets/voice-id-rTS4wZDW.js">
   <link rel="stylesheet" crossorigin href="./assets/access-DBuQJmWT.css">
-  <link rel="stylesheet" crossorigin href="./assets/site-DFeEgeyv.css">
+  <link rel="stylesheet" crossorigin href="./assets/site-D9e2-MWZ.css">
 </head>
 <body>
   <header class="hero">
@@ -29,9 +29,10 @@
     <div class="hero-text">
       <h1>After the Third Tunnel</h1>
       <p class="hindi" lang="hi">तीसरी सुरंग के बाद</p>
+      <p class="promise">Nightmare. The only way through.</p>
       <p class="lead">Twenty to midnight. You take the last bus over the mountain. One of your passengers leans forward and says: “Whatever happens, don’t stop the bus after the third tunnel.”</p>
       <div class="actions"><a class="button" id="play" href="play.html">Play the free opening</a><a class="quiet" href="#trailer">Watch the trailer</a><a class="quiet" id="buy-link" href="#buy">Buy the whole game</a></div>
-      <p class="small">A horror game with jump scares, recommended from 16 years. Runs in your browser on a computer. Nothing to install, no account.</p>
+      <p class="small">Supernatural horror with jump scares, for adults. Our own advice: 18 years and older. Runs in your browser on a computer. Nothing to install, no account.</p>
     </div>
   </header>
   <main>
@@ -43,9 +44,20 @@
       <div><h2>Seat fourteen is taken</h2><p>The 7N is an old bus on an old road: nine and a half tonnes, tired springs, wet asphalt and stretches without a barrier. You start the engine, open the doors, sell the tickets and drive.</p><p>For the first minutes it is an ordinary night. Then the ticket machine prints one ticket too many. Then you look into the mirror.</p></div>
       <img src="./assets/site/cockpit.webp" alt="View from the driver's seat: lit dials, a marigold garland and a wet road in the headlights" width="1600" height="900" loading="lazy">
     </section>
+    <section class="stories" id="stories">
+      <h2>Four buses. Four drivers. Nobody gets off.</h2>
+      <p>Four complete stories, each with its own road, its own passengers, its own horror and three endings. What you find, what you answer and whether you stop decides which one is yours.</p>
+      <div class="cards">
+        <article><img src="./assets/site/story-last-route.webp" alt="Headlights in the rain on a mountain road, reflected in the wet asphalt" width="1200" height="675" loading="lazy"><h3>The Last Route</h3><p class="tag">17 November</p><p>Twenty to midnight at the Kalsar depot. Six passengers get on, and they already know how you drive.</p></article>
+        <article><img src="./assets/site/story-return-ticket.webp" alt="A red bus on a snowy road above a frozen lake" width="1200" height="675" loading="lazy"><h3>The Return Ticket</h3><p class="tag">26 January, minus six degrees</p><p>A girl hands you a return ticket for a village that has been under water for twenty-three years.</p></article>
+        <article><img src="./assets/site/story-never-arrived.webp" alt="A blue bus alone on a white salt plain at night" width="1200" height="675" loading="lazy"><h3>The Bus That Never Arrived</h3><p class="tag">9 March</p><p>A bus rolls into a forgotten depot. The engine is cold, the passengers are silent, and nobody sits at the wheel. There are four rules.</p></article>
+        <article><img src="./assets/site/story-road-beneath.webp" alt="A yellow bus passes an old court building at night" width="1200" height="675" loading="lazy"><h3>The Road Beneath the Road</h3><p class="tag">Tonight</p><p>The last shuttle home. Your passengers talk about this night as if it were long ago.</p></article>
+      </div>
+      <p class="small">A first journey takes about 20 to 35 minutes in each story. The stories are finished; their voices are still temporary.</p>
+    </section>
     <section class="people">
-      <h2>Six passengers who remember you</h2>
-      <p>They notice whether you stop, answer, listen or say nothing at all. Later on, it matters.</p>
+      <h2>Twenty-one passengers who watch you</h2>
+      <p>They have names, faces, voices and memories. They notice whether you stop, answer, listen or say nothing at all. Some of them also look at you when you are not looking.</p>
       <div class="faces" id="faces">
         <figure><img src="./assets/site/face-gopal.webp" alt="Gopal, an older man with a short grey beard" width="720" height="900" loading="lazy"><figcaption><b>Gopal Negi</b>, a retired teacher. Counts things. <button type="button" data-voice="gopal">Hear him</button></figcaption></figure>
         <figure><img src="./assets/site/face-kamla.webp" alt="Kamla, a woman looking out of the window" width="720" height="900" loading="lazy"><figcaption><b>Kamla</b>, on her way to her daughter. <button type="button" data-voice="kamla">Hear her</button></figcaption></figure>
@@ -53,6 +65,12 @@
         <figure><img src="./assets/site/face-saxena.webp" alt="Saxena, a man in a dark suit, looking up from under his brows" width="720" height="900" loading="lazy"><figcaption><b>Saxena</b>, a contractor in a hurry. <button type="button" data-voice="saxena">Hear him</button></figcaption></figure>
         <figure><img src="./assets/site/face-tara.webp" alt="Tara, a doctor in a white coat" width="720" height="900" loading="lazy"><figcaption><b>Dr Tara</b>, whose window mists over. <button type="button" data-voice="tara">Hear her</button></figcaption></figure>
         <figure><img src="./assets/site/face-meher.webp" alt="Meher, a young woman, her face half in shadow" width="720" height="900" loading="lazy"><figcaption><b>Meher</b>. You know her voice from the radio. <button type="button" data-voice="meher">Hear her</button></figcaption></figure>
+        <figure><img src="./assets/site/face-munni.webp" alt="A girl of about eight in a purple jumper, looking straight at the driver" width="720" height="900" loading="lazy"><figcaption><b>The girl in seat one</b>. Has a ticket. That is the problem. <button type="button" data-voice="munni">Hear her</button></figcaption></figure>
+        <figure><img src="./assets/site/face-noor.webp" alt="Noor Bano, a woman in a white headscarf with wet eyes" width="720" height="900" loading="lazy"><figcaption><b>Noor Bano</b>, a midwife. She counts the children.</figcaption></figure>
+        <figure><img src="./assets/site/face-dsouza.webp" alt="An older bald man, half hidden behind a pole" width="720" height="900" loading="lazy"><figcaption><b>The man with the jokes</b>. He knows one. <button type="button" data-voice="dsouza">Hear him</button></figcaption></figure>
+        <figure><img src="./assets/site/face-escort.webp" alt="A man in a grey uniform and cap" width="720" height="900" loading="lazy"><figcaption><b>The escort</b>. He says: drive.</figcaption></figure>
+        <figure><img src="./assets/site/face-rohan.webp" alt="Rohan, a young man with dark hair" width="720" height="900" loading="lazy"><figcaption><b>Rohan</b>, who jokes about Thursday. <button type="button" data-voice="rohan">Hear him</button></figcaption></figure>
+        <figure><img src="./assets/site/face-sahil.webp" alt="A boy in a grey hood, his face in shadow" width="720" height="900" loading="lazy"><figcaption><b>The boy in the hood</b>. He has one shoe.</figcaption></figure>
       </div>
       <p class="small" id="voice-line" role="status">All of them speak. These voices are temporary: a computer made them, and actors will replace them.</p>
     </section>
@@ -63,20 +81,19 @@
     <section class="pair">
       <figure><img src="./assets/site/shadow.webp" alt="In a tunnel, the shadow of a second bus with heads in its windows runs along the wall" width="1600" height="900" loading="lazy"><figcaption>One bus. Two shadows.</figcaption></figure>
       <figure><img src="./assets/site/hands.webp" alt="Pale handprints of different sizes cover the left half of the windscreen" width="1600" height="900" loading="lazy"><figcaption>They want to come in. Or out.</figcaption></figure>
+      <figure><img src="./assets/site/frost.webp" alt="In a snow gallery, frost covers half of the windscreen. Somebody has written in it: one short" width="1600" height="900" loading="lazy"><figcaption>The count was wrong.</figcaption></figure>
+      <figure><img src="./assets/site/clock.webp" alt="A forest road at night. A lit board beside it shows a time" width="1600" height="900" loading="lazy"><figcaption>That sign is six minutes ahead of your watch.</figcaption></figure>
     </section>
-    <section class="levels">
-      <h2>Three ways to drive the night</h2>
-      <p>Same road, same story, same three endings. You choose how much of it comes close, and you can change your mind on the way.</p>
-      <div class="cards">
-        <div class="easy"><h3>Night Journey</h3><p class="tag">Easy, 8 to 10 scares</p><p>Atmosphere before shock. Things are wrong, but they keep their distance and give you time.</p></div>
-        <div class="medium"><h3>Disturbing Journey</h3><p class="tag">Medium, 12 to 15 scares</p><p>They are inside the bus. Do not trust the mirror, and do not trust the seats.</p></div>
-        <div class="hard"><h3>Nightmare Journey</h3><p class="tag">Hard, 16 to 18 scares</p><p>Everything, close, and mostly without warning. Not for everybody.</p></div>
-      </div>
-      <p class="small">There are 31 different scares, and every journey picks its own. The free opening has two of the quiet ones.</p>
+    <section class="nightmare">
+      <h2>One difficulty. One promise.</h2>
+      <p class="promise">Nightmare.</p>
+      <p>There is no easy night to choose. Everybody who gets in drives through all of it. It begins quietly: a sign, a ticket, a breath. It does not stay quiet.</p>
+      <p>There are 68 different scares in the four stories, and none of them is a picture thrown at the screen. Every one is staged in the world of the game, with bodies, light and sound. They wait while you answer a question, they never take the wheel out of your hands, and between them you get just enough silence to start listening.</p>
+      <p class="small">The free opening has two of the quiet ones.</p>
     </section>
     <section id="buy" class="buy">
       <h2>The whole journey</h2>
-      <p>Ten kilometres of mountain road, about half an hour for a first journey, three endings. What you find out, and what you do after the third tunnel, decides which one is yours.</p>
+      <p>All four stories, all chapters, twelve endings. The free opening is the beginning of the first story, up to the first village, as it is in the whole game.</p>
       <p>Pay once and keep it. No advertisements, no subscription, nothing else to buy. After the purchase the game no longer needs our server.</p>
       <p id="shop-state" role="status"></p>
       <div class="actions"><button class="button" id="buy-button" type="button">Buy</button><a class="quiet" href="play.html">Try the free opening first</a></div>
@@ -86,9 +103,10 @@
     <section class="facts">
       <h2>Before you get in</h2>
       <dl>
-        <dt>What is in it</dt><dd>Jump scares, sudden loud sounds, darkness, narrow spaces, drowned people, and an accident in which a child died. No blood and no weapons. Nothing flashes faster than three times a second. We recommend it from 16 years; this is our own advice, not an official rating.</dd>
-        <dt>If it is too much</dt><dd>You can pause at any moment. Settings can soften the pictures, take away sudden loudness, calm the camera, and turn the scares down on a volume control of their own.</dd>
-        <dt>Easier to play</dt><dd>Subtitles for every voice and whisper in several sizes, brightness, help with steering, and keys you can change.</dd>
+        <dt>What is in it</dt><dd>Intense supernatural horror for adults: jump scares, sudden loud sounds, darkness, narrow spaces, drowning, dead bodies and distorted faces, the deaths of children, guilt and grief, and a road accident. No blood and no weapons. Lamps never flicker faster than three times a second. We recommend it from 18 years; this is our own advice, not an official rating.</dd>
+        <dt>If it is too much</dt><dd>You can pause at any moment, and your journey is kept. Settings can calm the camera and cut the loudest peaks of the sound. They do not remove what happens. If you are looking for a gentle scare, this is the wrong bus.</dd>
+        <dt>To play it at all</dt><dd>Subtitles for every voice and whisper in several sizes, brightness, separate volumes, help with steering, and keys you can change.</dd>
+        <dt>Controls</dt><dd>W and S drive and brake, A and D steer, the mouse looks. E opens doors and touches things, hold the right mouse button to look closely into the mirror, 1 to 4 answer, F is for the headlights, G leaves the seat. All keys can be changed.</dd>
         <dt>Computer</dt><dd>Windows, macOS or Linux with a keyboard and mouse, 4 GB of free memory and a graphics card that is not older than about eight years. There are three picture settings. Not made for phones.</dd>
         <dt>Browser</dt><dd>A current Chrome or Edge is best. It needs WebGL 2. Headphones make it worse, in the good way.</dd>
       </dl>
